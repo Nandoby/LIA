@@ -36,7 +36,7 @@
 </p>
 
 <p align="center">
-  <strong>Version 1.13.10</strong> — Calendar-to-routes timezone fix, datetime.utcnow() eradication — April 2026
+  <strong>Version 1.14.0</strong> — Calendar-to-routes timezone fix, datetime.utcnow() eradication — April 2026
 </p>
 
 ---
@@ -506,9 +506,8 @@ REDIS_URL=redis://localhost:6379/0
 SECRET_KEY=change-me-in-production-use-openssl-rand-base64-32
 FERNET_KEY=your-fernet-key-here
 
-# LLM Provider API keys are configured via Admin UI after first login
-# (Settings > Administration > LLM Configuration)
-# At least one provider (typically OpenAI) is required.
+# LLM Provider (at least one required)
+OPENAI_API_KEY=sk-...
 
 # Google OAuth (optional)
 GOOGLE_CLIENT_ID=...
