@@ -38,13 +38,16 @@ const nextConfig: NextConfig = {
   // Turbopack configuration (default in Next.js 16)
   turbopack: {},
 
-  // Next.js 16 rejects local <Image> sources carrying a query string unless
-  // images.localPatterns allows it. Landing screenshots use `?v=<APP_VERSION>`
-  // for cache busting; every other local image stays query-free.
+  // Image optimization — allowlist for query strings on local images.
+  // The landing screenshots use ?v={APP_VERSION} as a cache-busting suffix
+  // (see src/components/landing/ScreenshotsSection.tsx); Next.js 16 prerender
+  // refuses unknown query strings on /_next/image without an explicit pattern.
   images: {
     localPatterns: [
-      { pathname: '/**', search: '' },
-      { pathname: '/screenshots/**' },
+      {
+        pathname: '/screenshots/**',
+        search: 'v=*',
+      },
     ],
   },
 
