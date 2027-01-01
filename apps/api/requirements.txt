@@ -115,7 +115,7 @@ striprtf>=0.0.26  # RTF text extraction for RAG Spaces (pure Python)
 # Skills — used by bundled system skills (scripts/)
 segno>=1.6.0  # Pure-Python QR code generator (no C deps, tiny) — qr-code skill
 odfpy>=1.4.1  # ODF (ODT/ODS/ODP) text extraction for RAG Spaces
-ebooklib>=0.18  # EPUB text extraction for RAG Spaces
+ebooklib>=0.21  # EPUB text extraction for RAG Spaces
 defusedxml>=0.7.1  # Secure XML parsing (prevents XXE, XML bombs) for RAG Spaces
 
 # DevOps — Claude CLI Remote Server Management
